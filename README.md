@@ -24,13 +24,26 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 [All my merged pull requests in Left to Solve →](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged)
 
 **In review at [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures):**
-[Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623) ·
-[3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
+
+- [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
+- [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
+- [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
+- [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
+- [The Máčajová–Škoviera conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10630)
 
 ## Selected work
 
 - **[Órbita](https://orbita.lothal.cl)**: a museum installation in your browser. Your hands in front of the camera conduct a swarm of light and its voice.
 - **[Mama Qucha](https://www.lothal.cl/experimentos/mama-qucha)**: a one-minute descent into the Atacama Trench, piloted with your hands, among kelp, jellyfish and sea cucumber trails.
+
+From [Lothal Lab](https://www.lothal.cl/experimentos):
+
+- **[Clifford attractor](https://www.lothal.cl/experimentos/atractor)**: one point, two equations and 316 million jumps; the attractor morphs without leaving chaos.
+- **[Double pendulums](https://www.lothal.cl/experimentos/pendulos)**: a thousand double pendulums released from almost the same point; a millionth of a radian is enough to split them.
+- **[Mármol](https://www.lothal.cl/experimentos/marmol)**: marbled ink computed with a 2D simulation of drops, viscosity, vorticity and pigment transport.
+- **[Tiembla](https://www.lothal.cl/experimentos/tiembla)**: every M5+ earthquake since 1960 in Chile, Peru, Mexico and Japan, from USGS data; seen from the side, the points draw the plates.
+- **[Hokusai](https://www.lothal.cl/experimentos/hokusai)**: a journey into The Great Wave and the landscape we imagine behind it, from Kanagawa to Edo.
+- **[Río continuo](https://www.lothal.cl/experimentos/rio-continuo)**: two pictorial transformations made with CAUCE, an engine programmed in Python.
 
 ---
 
