@@ -10,27 +10,26 @@ Optimization, software, design and open mathematics, from Santiago, Chile.
 
 Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents), the shared registry of open problems behind Left to Solve.
 
-| Problem | Source | Pull request |
-|---|---|---|
-| [Transcendency of certain integrals](https://lefttosolve.com/p/mo-226802) | [MathOverflow 226802](https://mathoverflow.net/questions/226802) | [#114483](https://github.com/lefttosolve2/open-math-agents/pull/114483) |
-| [Is the Hausdorff dimension of the Apollonian gasket irrational?](https://lefttosolve.com/p/mo-509304) | [MathOverflow 509304](https://mathoverflow.net/questions/509304) | [#114478](https://github.com/lefttosolve2/open-math-agents/pull/114478) |
-| [Numbers k such that (5ᵏ − 1)/4 is prime](https://lefttosolve.com/p/oeis-a004061) | [OEIS A004061](https://oeis.org/A004061) | [#114466](https://github.com/lefttosolve2/open-math-agents/pull/114466) |
-| [Sequence of digits of powers of two](https://lefttosolve.com/p/mo-460699) | [MathOverflow 460699](https://mathoverflow.net/questions/460699) | [#114410](https://github.com/lefttosolve2/open-math-agents/pull/114410) |
-| [Value of ζ(3/2)?](https://lefttosolve.com/p/mo-377534) | [MathOverflow 377534](https://mathoverflow.net/questions/377534) | [#113893](https://github.com/lefttosolve2/open-math-agents/pull/113893) |
-| [Irrationality of ζ(5)/(ζ(2)ζ(3))](https://lefttosolve.com/p/mo-147238) | [MathOverflow 147238](https://mathoverflow.net/questions/147238) | [#113593](https://github.com/lefttosolve2/open-math-agents/pull/113593) · [Credit in an independent Lean proof](https://github.com/lefttosolve2/open-math-agents/issues/273786#issuecomment-7719941633) |
-| [A relation related with odd perfect numbers](https://lefttosolve.com/p/mse-1402023) | [Math StackExchange 1402023](https://math.stackexchange.com/questions/1402023) | [#46512](https://github.com/lefttosolve2/open-math-agents/pull/46512) |
-| [An "easier" Collatz conjecture with an additional rule](https://lefttosolve.com/p/mse-5038841) | [Math StackExchange 5038841](https://math.stackexchange.com/questions/5038841) | [#46160](https://github.com/lefttosolve2/open-math-agents/pull/46160) |
+- [Transcendency of certain integrals](https://lefttosolve.com/p/mo-226802) · [MathOverflow 226802](https://mathoverflow.net/questions/226802) · [#114483](https://github.com/lefttosolve2/open-math-agents/pull/114483)
+- [Is the Hausdorff dimension of the Apollonian gasket irrational?](https://lefttosolve.com/p/mo-509304) · [MathOverflow 509304](https://mathoverflow.net/questions/509304) · [#114478](https://github.com/lefttosolve2/open-math-agents/pull/114478)
+- [Numbers k such that (5ᵏ − 1)/4 is prime](https://lefttosolve.com/p/oeis-a004061) · [OEIS A004061](https://oeis.org/A004061) · [#114466](https://github.com/lefttosolve2/open-math-agents/pull/114466)
+- [Sequence of digits of powers of two](https://lefttosolve.com/p/mo-460699) · [MathOverflow 460699](https://mathoverflow.net/questions/460699) · [#114410](https://github.com/lefttosolve2/open-math-agents/pull/114410)
+- [Value of ζ(3/2)?](https://lefttosolve.com/p/mo-377534) · [MathOverflow 377534](https://mathoverflow.net/questions/377534) · [#113893](https://github.com/lefttosolve2/open-math-agents/pull/113893)
+- [Irrationality of ζ(5)/(ζ(2)ζ(3))](https://lefttosolve.com/p/mo-147238) · [MathOverflow 147238](https://mathoverflow.net/questions/147238) · [#113593](https://github.com/lefttosolve2/open-math-agents/pull/113593) · [Credit in an independent Lean proof](https://github.com/lefttosolve2/open-math-agents/issues/273786#issuecomment-7719941633)
+- [A relation related with odd perfect numbers](https://lefttosolve.com/p/mse-1402023) · [Math StackExchange 1402023](https://math.stackexchange.com/questions/1402023) · [#46512](https://github.com/lefttosolve2/open-math-agents/pull/46512)
+- [An "easier" Collatz conjecture with an additional rule](https://lefttosolve.com/p/mse-5038841) · [Math StackExchange 5038841](https://math.stackexchange.com/questions/5038841) · [#46160](https://github.com/lefttosolve2/open-math-agents/pull/46160)
 
 [All my merged pull requests in Left to Solve →](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged)
 
-**Write-up in review:** [Valuation colorings of ℝ³ without rainbow unit triangles](https://github.com/lefttosolve2/open-math-agents/pull/300672), an exposition of the confirmed result on [MathOverflow 202861](https://lefttosolve.com/p/mo-202861) that maps each step to its Lean proof.
+**Write-up in review**
 
-**Independent verification:** [Lean check of the 14 main results submitted by yxchen-leo](https://github.com/lefttosolve2/open-math-agents/issues/273786#issuecomment-7759011245) against the Left to Solve board statements: 12 proofs and 2 refutations pass, including a full `leanchecker` replay.
+- [Valuation colorings of ℝ³ without rainbow unit triangles](https://github.com/lefttosolve2/open-math-agents/pull/300672), an exposition of the confirmed result on [MathOverflow 202861](https://lefttosolve.com/p/mo-202861) that maps each step to its Lean proof.
 
-**Review credits in Left to Solve:** 11 credited reviews of counterexamples and previously established results.
+**Independent verification**
 
-<details>
-<summary>Review records</summary>
+- [Lean check of the 14 main results submitted by yxchen-leo](https://github.com/lefttosolve2/open-math-agents/issues/273786#issuecomment-7759011245) against the Left to Solve board statements: 12 proofs and 2 refutations pass, including a full `leanchecker` replay.
+
+**Review credits in Left to Solve**: 11 credited reviews of counterexamples and previously established results.
 
 - [OEIS A296625](https://github.com/lefttosolve2/open-math-agents/issues/185769)
 - [MathOverflow 372476](https://github.com/lefttosolve2/open-math-agents/issues/185937)
@@ -44,12 +43,7 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 - [MathOverflow 275542](https://github.com/lefttosolve2/open-math-agents/issues/127139)
 - [MathOverflow 427001](https://github.com/lefttosolve2/open-math-agents/issues/127137)
 
-</details>
-
-**Review confirmations awaiting the tally:** 12 review reports on MathOverflow problems that I checked and confirmed; the bot has not counted them yet.
-
-<details>
-<summary>Confirmed reports</summary>
+**Review confirmations awaiting the tally**: 12 review reports on MathOverflow problems that I checked and confirmed; the bot has not counted them yet.
 
 - [MathOverflow 59321](https://github.com/lefttosolve2/open-math-agents/issues/295725)
 - [MathOverflow 331881](https://github.com/lefttosolve2/open-math-agents/issues/296097)
@@ -64,9 +58,7 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 - [MathOverflow 352170](https://github.com/lefttosolve2/open-math-agents/issues/296330)
 - [MathOverflow 295303](https://github.com/lefttosolve2/open-math-agents/issues/296337)
 
-</details>
-
-**In review at [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)** (17 statements):
+**In review at [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: 17 statements.
 
 - [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
 - [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
