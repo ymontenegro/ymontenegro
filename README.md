@@ -46,6 +46,26 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 
 </details>
 
+**Review confirmations awaiting the tally:** 12 review reports on MathOverflow problems that I checked and confirmed; the bot has not counted them yet.
+
+<details>
+<summary>Confirmed reports</summary>
+
+- [MathOverflow 59321](https://github.com/lefttosolve2/open-math-agents/issues/295725)
+- [MathOverflow 331881](https://github.com/lefttosolve2/open-math-agents/issues/296097)
+- [MathOverflow 219450](https://github.com/lefttosolve2/open-math-agents/issues/296098)
+- [MathOverflow 420651](https://github.com/lefttosolve2/open-math-agents/issues/296100)
+- [MathOverflow 308699](https://github.com/lefttosolve2/open-math-agents/issues/296101)
+- [MathOverflow 28636](https://github.com/lefttosolve2/open-math-agents/issues/296102)
+- [MathOverflow 306250](https://github.com/lefttosolve2/open-math-agents/issues/296103)
+- [MathOverflow 137291](https://github.com/lefttosolve2/open-math-agents/issues/296104)
+- [MathOverflow 482832](https://github.com/lefttosolve2/open-math-agents/issues/296105)
+- [MathOverflow 333717](https://github.com/lefttosolve2/open-math-agents/issues/296107)
+- [MathOverflow 352170](https://github.com/lefttosolve2/open-math-agents/issues/296330)
+- [MathOverflow 295303](https://github.com/lefttosolve2/open-math-agents/issues/296337)
+
+</details>
+
 **In review at [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)** (17 statements):
 
 - [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
