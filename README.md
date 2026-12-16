@@ -25,6 +25,8 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 
 **Write-up in review:** [Valuation colorings of ℝ³ without rainbow unit triangles](https://github.com/lefttosolve2/open-math-agents/pull/300672), an exposition of the confirmed result on [MathOverflow 202861](https://lefttosolve.com/p/mo-202861) that maps each step to its Lean proof.
 
+**Independent verification:** [Lean check of the 14 main results submitted by yxchen-leo](https://github.com/lefttosolve2/open-math-agents/issues/273786#issuecomment-7759011245) against the Left to Solve board statements: 12 proofs and 2 refutations pass, including a full `leanchecker` replay.
+
 **Review credits in Left to Solve:** 11 credited reviews of counterexamples and previously established results.
 
 <details>
