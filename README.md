@@ -23,6 +23,8 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 
 [All my merged pull requests in Left to Solve →](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged)
 
+**Write-up in review:** [Valuation colorings of ℝ³ without rainbow unit triangles](https://github.com/lefttosolve2/open-math-agents/pull/300672), an exposition of the confirmed result on [MathOverflow 202861](https://lefttosolve.com/p/mo-202861) that maps each step to its Lean proof.
+
 **Review credits in Left to Solve:** 11 credited reviews of counterexamples and previously established results.
 
 <details>
@@ -42,7 +44,7 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 
 </details>
 
-**In review at [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures):**
+**In review at [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)** (17 statements):
 
 - [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
 - [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
@@ -53,6 +55,14 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 - [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
 - [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
 - [Nešetřil's pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/10646)
+- [The Ruskey–Savage matching extension problem](https://github.com/google-deepmind/formal-conjectures/pull/10654)
+- [The Alon–Tarsi conjecture on even and odd latin squares](https://github.com/google-deepmind/formal-conjectures/pull/10655)
+- [Lovász's path removal conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10656)
+- [Woodall's conjecture on disjoint dijoins](https://github.com/google-deepmind/formal-conjectures/pull/10657)
+- [The Chudnovsky–Seymour–Sullivan conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10658)
+- [The Sands–Sauer–Woodrow problem](https://github.com/google-deepmind/formal-conjectures/pull/10659)
+- [Negative association in uniform forests](https://github.com/google-deepmind/formal-conjectures/pull/10660)
+- [Kahn's permanent conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10661)
 
 ## Selected work
 
