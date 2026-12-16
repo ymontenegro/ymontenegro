@@ -49,6 +49,10 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 - [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
 - [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
 - [The Máčajová–Škoviera conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10630)
+- [The odd distance graph colouring problem](https://github.com/google-deepmind/formal-conjectures/pull/10643)
+- [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
+- [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
+- [Nešetřil's pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/10646)
 
 ## Selected work
 
