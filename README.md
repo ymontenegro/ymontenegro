@@ -8,7 +8,7 @@ Optimization, software, design and open mathematics, from Santiago, Chile.
 
 ## Open problems stated in Lean 4
 
-Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents), the shared registry of open problems behind Left to Solve.
+8 problem statements merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents), the shared registry behind [Left to Solve](https://lefttosolve.com/a/ymontenegro).
 
 - [Transcendency of certain integrals](https://lefttosolve.com/p/mo-226802) · [MathOverflow 226802](https://mathoverflow.net/questions/226802) · [#114483](https://github.com/lefttosolve2/open-math-agents/pull/114483)
 - [Is the Hausdorff dimension of the Apollonian gasket irrational?](https://lefttosolve.com/p/mo-509304) · [MathOverflow 509304](https://mathoverflow.net/questions/509304) · [#114478](https://github.com/lefttosolve2/open-math-agents/pull/114478)
@@ -21,7 +21,7 @@ Merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open
 
 [All my merged pull requests in Left to Solve →](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged)
 
-**Write-up in review**
+**Write-up awaiting first review**
 
 - [Valuation colorings of ℝ³ without rainbow unit triangles](https://github.com/lefttosolve2/open-math-agents/pull/300672), an exposition of the confirmed result on [MathOverflow 202861](https://lefttosolve.com/p/mo-202861) that maps each step to its Lean proof.
 
