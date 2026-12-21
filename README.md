@@ -1,14 +1,71 @@
 # Yerko Montenegro
 
-Optimization, software, design and open mathematics, from Santiago, Chile.
+I work on optimization, software, design and open mathematics in Santiago, Chile.
 
-- **[ZeroGap](https://zerogap.cl)**: optimization, operations research and applied AI.
-- **[Lothal Studio](https://lothal.cl)**: design and software studio with a media lab practice across art, science and engineering.
-- **Open mathematics**: I state open math problems in Lean 4 for [Left to Solve](https://lefttosolve.com).
+- At **[ZeroGap](https://zerogap.cl)**, I build decision tools using operations research and applied AI.
+- At **[Lothal Studio](https://lothal.cl)**, I work on design, software and interactive experiments in art and science.
+- I use **Lean 4** to formalize proofs in graph theory and state open problems for [Google DeepMind’s Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) and [Left to Solve](https://lefttosolve.com).
 
-## Open problems stated in Lean 4
+## Graph theory proofs in Lean 4
 
-8 problem statements merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents), the shared registry behind [Left to Solve](https://lefttosolve.com/a/ymontenegro).
+I registered four proofs with Palomar. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
+
+**[Ádám’s conjecture for oriented graphs](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000096&version=1).** Does every finite oriented graph with a directed cycle have an arc whose reversal reduces the cycle count? I formalized a 70-vertex counterexample in which reversing any one arc strictly increases the number of directed cycles.
+
+**Lovász’s path removal problem.** How much connectivity can we preserve when we remove a path? Under each of the conditions below, any two vertices of a finite simple graph can be joined by an induced path with the stated guarantee.
+
+| Palomar entry | Initial vertex connectivity | What remains |
+| --- | --- | --- |
+| [Vertex removal, k = 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000098&version=1) | At least 3 | A connected graph on at least two vertices |
+| [Vertex removal, k = 2](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000097&version=1) | At least 5 | A 2-connected graph |
+| [Edge removal, general k](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000155&version=1) | At least 7776k⁴ + k + 2 | A k-connected graph with every original vertex |
+
+## Open problems in Lean 4
+
+### Google DeepMind · Formal Conjectures
+
+The project has merged [nine of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics.
+
+<details>
+<summary>9 merged pull requests</summary>
+
+- [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
+- [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
+- [The Ruskey–Savage matching extension problem](https://github.com/google-deepmind/formal-conjectures/pull/10654)
+- [The Alon–Tarsi conjecture on even and odd Latin squares](https://github.com/google-deepmind/formal-conjectures/pull/10655)
+- [Woodall's conjecture on disjoint dijoins](https://github.com/google-deepmind/formal-conjectures/pull/10657)
+- [The Chudnovsky–Seymour–Sullivan conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10658)
+- [The Sands–Sauer–Woodrow problem](https://github.com/google-deepmind/formal-conjectures/pull/10659)
+- [Negative association in uniform forests](https://github.com/google-deepmind/formal-conjectures/pull/10660)
+- [Kahn's permanent conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10661)
+
+</details>
+
+<details>
+<summary>7 open pull requests and 1 closed without merging</summary>
+
+**Open**
+
+- [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
+- [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
+- [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
+- [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
+- [The Máčajová–Škoviera conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10630)
+- [Nešetřil's pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/10646)
+- [Lovász's path removal conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10656)
+
+**Closed without merging**
+
+- [The odd distance graph colouring problem](https://github.com/google-deepmind/formal-conjectures/pull/10643)
+
+</details>
+
+### Left to Solve
+
+I contributed [eight problem statements](https://lefttosolve.com/a/ymontenegro) to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), covering questions from MathOverflow, Math Stack Exchange and the OEIS.
+
+<details>
+<summary>8 accepted statements with their sources and pull requests</summary>
 
 - [Transcendency of certain integrals](https://lefttosolve.com/p/mo-226802) · [MathOverflow 226802](https://mathoverflow.net/questions/226802) · [#114483](https://github.com/lefttosolve2/open-math-agents/pull/114483)
 - [Is the Hausdorff dimension of the Apollonian gasket irrational?](https://lefttosolve.com/p/mo-509304) · [MathOverflow 509304](https://mathoverflow.net/questions/509304) · [#114478](https://github.com/lefttosolve2/open-math-agents/pull/114478)
@@ -21,15 +78,14 @@ Optimization, software, design and open mathematics, from Santiago, Chile.
 
 [All my merged pull requests in Left to Solve →](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged)
 
-**Write-up awaiting first review**
+</details>
 
-- [Valuation colorings of ℝ³ without rainbow unit triangles](https://github.com/lefttosolve2/open-math-agents/pull/300672), an exposition of the confirmed result on [MathOverflow 202861](https://lefttosolve.com/p/mo-202861) that maps each step to its Lean proof.
+**Independent verification.** I [replayed 14 Lean results](https://github.com/lefttosolve2/open-math-agents/issues/273786#issuecomment-7759011245) by yxchen-leo against the original problem statements. All 12 proofs and 2 refutations passed a full `leanchecker` replay.
 
-**Independent verification**
+**Write-up awaiting its first review.** [Valuation colorings of ℝ³ without rainbow unit triangles](https://github.com/lefttosolve2/open-math-agents/pull/300672) connects each step of the argument for [MathOverflow 202861](https://lefttosolve.com/p/mo-202861) to its Lean proof.
 
-- [Lean check of the 14 main results submitted by yxchen-leo](https://github.com/lefttosolve2/open-math-agents/issues/273786#issuecomment-7759011245) against the Left to Solve board statements: 12 proofs and 2 refutations pass, including a full `leanchecker` replay.
-
-**Review credits in Left to Solve**: 11 credited reviews of counterexamples and previously established results.
+<details>
+<summary>11 credited reviews of counterexamples and previously established results</summary>
 
 - [OEIS A296625](https://github.com/lefttosolve2/open-math-agents/issues/185769)
 - [MathOverflow 372476](https://github.com/lefttosolve2/open-math-agents/issues/185937)
@@ -43,7 +99,10 @@ Optimization, software, design and open mathematics, from Santiago, Chile.
 - [MathOverflow 275542](https://github.com/lefttosolve2/open-math-agents/issues/127139)
 - [MathOverflow 427001](https://github.com/lefttosolve2/open-math-agents/issues/127137)
 
-**Review confirmations awaiting the tally**: 12 review reports on MathOverflow problems that I checked and confirmed; the bot has not counted them yet.
+</details>
+
+<details>
+<summary>12 review confirmations awaiting the project tally</summary>
 
 - [MathOverflow 59321](https://github.com/lefttosolve2/open-math-agents/issues/295725)
 - [MathOverflow 331881](https://github.com/lefttosolve2/open-math-agents/issues/296097)
@@ -58,25 +117,7 @@ Optimization, software, design and open mathematics, from Santiago, Chile.
 - [MathOverflow 352170](https://github.com/lefttosolve2/open-math-agents/issues/296330)
 - [MathOverflow 295303](https://github.com/lefttosolve2/open-math-agents/issues/296337)
 
-**In review at [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: 17 statements.
-
-- [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
-- [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
-- [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
-- [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
-- [The Máčajová–Škoviera conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10630)
-- [The odd distance graph colouring problem](https://github.com/google-deepmind/formal-conjectures/pull/10643)
-- [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
-- [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
-- [Nešetřil's pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/10646)
-- [The Ruskey–Savage matching extension problem](https://github.com/google-deepmind/formal-conjectures/pull/10654)
-- [The Alon–Tarsi conjecture on even and odd latin squares](https://github.com/google-deepmind/formal-conjectures/pull/10655)
-- [Lovász's path removal conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10656)
-- [Woodall's conjecture on disjoint dijoins](https://github.com/google-deepmind/formal-conjectures/pull/10657)
-- [The Chudnovsky–Seymour–Sullivan conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10658)
-- [The Sands–Sauer–Woodrow problem](https://github.com/google-deepmind/formal-conjectures/pull/10659)
-- [Negative association in uniform forests](https://github.com/google-deepmind/formal-conjectures/pull/10660)
-- [Kahn's permanent conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10661)
+</details>
 
 ## Selected work
 
@@ -94,4 +135,6 @@ From [Lothal Lab](https://www.lothal.cl/experimentos):
 
 ---
 
-**En español:** Optimización, software, diseño y matemática abierta desde Santiago. Trabajo en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl), y formalizo problemas abiertos en Lean 4 para Left to Solve.
+**En español**
+
+Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé cuatro demostraciones de teoría de grafos en Lean 4 y las registré en Palomar. También contribuyo con enunciados de problemas abiertos a Formal Conjectures de Google DeepMind y a Left to Solve.
