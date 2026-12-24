@@ -24,10 +24,10 @@ I registered four proofs with Palomar. The [Lean source files](https://github.co
 
 ### Google DeepMind · Formal Conjectures
 
-The project has merged [nine of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics.
+The project has merged [13 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (13 of 17 submitted, as of December 24, 2026). Across Formal Conjectures and Left to Solve, I have 21 merged contributions of mathematical statements; these are distinct from my registered proofs.
 
 <details>
-<summary>9 merged pull requests</summary>
+<summary>13 merged pull requests</summary>
 
 - [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
 - [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
@@ -38,21 +38,21 @@ The project has merged [nine of my pull requests](https://github.com/google-deep
 - [The Sands–Sauer–Woodrow problem](https://github.com/google-deepmind/formal-conjectures/pull/10659)
 - [Negative association in uniform forests](https://github.com/google-deepmind/formal-conjectures/pull/10660)
 - [Kahn's permanent conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10661)
+- [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
+- [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
+- [Nešetřil's pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/10646)
+- [Lovász's path removal conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10656)
 
 </details>
 
 <details>
-<summary>7 open pull requests and 1 closed without merging</summary>
+<summary>3 open pull requests and 1 closed without merging</summary>
 
 **Open**
 
-- [Ádám's conjecture on arc reversals](https://github.com/google-deepmind/formal-conjectures/pull/10623)
-- [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
 - [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
 - [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
 - [The Máčajová–Škoviera conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10630)
-- [Nešetřil's pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/10646)
-- [Lovász's path removal conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10656)
 
 **Closed without merging**
 
@@ -137,4 +137,4 @@ From [Lothal Lab](https://www.lothal.cl/experimentos):
 
 **En español**
 
-Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé cuatro demostraciones de teoría de grafos en Lean 4 y las registré en Palomar. También contribuyo con enunciados de problemas abiertos a Formal Conjectures de Google DeepMind y a Left to Solve.
+Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé cuatro demostraciones de teoría de grafos en Lean 4 y las registré en Palomar. También contribuyo con enunciados de problemas abiertos: 13 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (24 de diciembre de 2026).
