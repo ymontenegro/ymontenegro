@@ -4,11 +4,11 @@ I work on optimization, software, design and open mathematics in Santiago, Chile
 
 - At **[ZeroGap](https://zerogap.cl)**, I build decision tools using operations research and applied AI.
 - At **[Lothal Studio](https://lothal.cl)**, I work on design, software and interactive experiments in art and science.
-- I use **Lean 4** to formalize proofs in graph theory and state open problems for [Google DeepMind’s Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) and [Left to Solve](https://lefttosolve.com).
+- I use **Lean 4** to formalize proofs, mostly in graph theory, and state open problems for [Google DeepMind’s Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) and [Left to Solve](https://lefttosolve.com).
 
-## Graph theory proofs in Lean 4
+## Proofs in Lean 4
 
-I registered four proofs with Palomar. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
+I registered eleven proofs with Palomar. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
 
 **[Ádám’s conjecture for oriented graphs](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000096&version=1).** Does every finite oriented graph with a directed cycle have an arc whose reversal reduces the cycle count? I formalized a 70-vertex counterexample in which reversing any one arc strictly increases the number of directed cycles.
 
@@ -20,14 +20,26 @@ I registered four proofs with Palomar. The [Lean source files](https://github.co
 | [Vertex removal, k = 2](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000097&version=1) | At least 5 | A 2-connected graph |
 | [Edge removal, general k](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000155&version=1) | At least 7776k⁴ + k + 2 | A k-connected graph with every original vertex |
 
+**Formalizations of known results.** The mathematics of the next seven is due to other authors or was already known; my contribution is the Lean proof.
+
+| Palomar entry | Result |
+| --- | --- |
+| [Gallai's circuit cover conjecture](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000082&version=1) | The vertices of every finite strong digraph with at least two vertices can be covered by α directed circuits, where α is the stability number (Bessy and Thomassé, 2007) |
+| [Not every 2-tough graph is Hamiltonian](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000083&version=1) | For every ε > 0 there is a (9/4 − ε)-tough graph without a Hamiltonian path (Bauer, Broersma and Veldman, 2000) |
+| [A counterexample to Tutte's conjecture](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000087&version=2) | A cubic, bipartite, 3-connected graph on 54 vertices that is not Hamiltonian (Ellingham and Horton, 1983) |
+| [Stiebitz's theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000096&version=1) | If every vertex v has degree at least a(v) + b(v) + 1, the vertices split into two nonempty parts with at least a(v) and b(v) neighbours inside, respectively (Stiebitz, 1996) |
+| [Two-point sets](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000217&version=1) | Some subset of the plane meets every line in exactly two points, and each line can be given its own cardinal from 2 to the continuum (Mazurkiewicz, 1914; Sierpiński, 1953) |
+| [Three clouds and the continuum hypothesis](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000218&version=1) | Three clouds cover the plane if and only if the continuum hypothesis holds (Komjáth, 2001; Schmerl, 2003) |
+| [Peak-nesting polynomials](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000183&version=1) | A conjecture of Alexandersson and Leite on ultra log-concavity fails at 130 vertices, and at 139 for connected graphs |
+
 ## Open problems in Lean 4
 
 ### Google DeepMind · Formal Conjectures
 
-The project has merged [13 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (13 of 17 submitted, as of December 24, 2026). Across Formal Conjectures and Left to Solve, I have 21 merged contributions of mathematical statements; these are distinct from my registered proofs.
+The project has merged [14 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (14 of 22 submitted, as of December 25, 2026). Across Formal Conjectures and Left to Solve, I have 22 merged contributions of mathematical statements; these are distinct from my registered proofs.
 
 <details>
-<summary>13 merged pull requests</summary>
+<summary>14 merged pull requests</summary>
 
 - [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
 - [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
@@ -42,17 +54,22 @@ The project has merged [13 of my pull requests](https://github.com/google-deepmi
 - [3 is a primitive root modulo 16q⁴ + 1](https://github.com/google-deepmind/formal-conjectures/pull/10624)
 - [Nešetřil's pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/10646)
 - [Lovász's path removal conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10656)
+- [The Máčajová–Škoviera conjecture on two perfect matchings](https://github.com/google-deepmind/formal-conjectures/pull/10630)
 
 </details>
 
 <details>
-<summary>3 open pull requests and 1 closed without merging</summary>
+<summary>7 open pull requests and 1 closed without merging</summary>
 
 **Open**
 
 - [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
 - [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
-- [The Máčajová–Škoviera conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10630)
+- [Thomassen's conjecture on girth and average degree](https://github.com/google-deepmind/formal-conjectures/pull/11777)
+- [Seymour's self-minor conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11778)
+- [The Hoàng–McDiarmid conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11779)
+- [The weak pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/11780)
+- [Tarsi's conjecture on unions of degenerate graphs](https://github.com/google-deepmind/formal-conjectures/pull/11781)
 
 **Closed without merging**
 
@@ -137,4 +154,4 @@ From [Lothal Lab](https://www.lothal.cl/experimentos):
 
 **En español**
 
-Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé cuatro demostraciones de teoría de grafos en Lean 4 y las registré en Palomar. También contribuyo con enunciados de problemas abiertos: 13 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (24 de diciembre de 2026).
+Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé once demostraciones en Lean 4, la mayoría de teoría de grafos, y las registré en Palomar. También contribuyo con enunciados de problemas abiertos: 14 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (25 de diciembre de 2026).
