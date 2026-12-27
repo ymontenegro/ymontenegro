@@ -36,7 +36,7 @@ I registered eleven proofs with Palomar. The [Lean source files](https://github.
 
 ### Google DeepMind · Formal Conjectures
 
-The project has merged [14 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (14 of 22 submitted, as of December 25, 2026). Across Formal Conjectures and Left to Solve, I have 22 merged contributions of mathematical statements; these are distinct from my registered proofs.
+The project has merged [14 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (14 of 22 submitted, as of December 26, 2026). Across Formal Conjectures and Left to Solve, I have 22 merged contributions of mathematical statements; these are distinct from my registered proofs.
 
 <details>
 <summary>14 merged pull requests</summary>
@@ -79,7 +79,7 @@ The project has merged [14 of my pull requests](https://github.com/google-deepmi
 
 ### Left to Solve
 
-I contributed [eight problem statements](https://lefttosolve.com/a/ymontenegro) to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), covering questions from MathOverflow, Math Stack Exchange and the OEIS.
+I contributed eight problem statements to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents), covering questions from MathOverflow, Math Stack Exchange and the OEIS. See [my merged pull requests](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) and [my Left to Solve profile](https://lefttosolve.com/a/ymontenegro).
 
 <details>
 <summary>8 accepted statements with their sources and pull requests</summary>
@@ -154,4 +154,4 @@ From [Lothal Lab](https://www.lothal.cl/experimentos):
 
 **En español**
 
-Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé once demostraciones en Lean 4, la mayoría de teoría de grafos, y las registré en Palomar. También contribuyo con enunciados de problemas abiertos: 14 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (25 de diciembre de 2026).
+Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé once demostraciones en Lean 4, la mayoría de teoría de grafos, y las registré en Palomar. También contribuyo con enunciados de problemas abiertos: 14 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (26 de diciembre de 2026).
