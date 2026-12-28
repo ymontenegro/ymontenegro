@@ -10,7 +10,7 @@ I work on optimization, software, design and open mathematics in Santiago, Chile
 
 I registered eleven proofs with Palomar, and nine more are published and awaiting registration. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
 
-**[Ádám’s conjecture for oriented graphs](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000096&version=1).** Does every finite oriented graph with a directed cycle have an arc whose reversal reduces the cycle count? I formalized a 70-vertex counterexample in which reversing any one arc strictly increases the number of directed cycles.
+**[Ádám’s conjecture for oriented graphs](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000096&version=1).** Does every finite oriented graph with a directed cycle have an arc whose reversal reduces the cycle count? I formalized a 70-vertex counterexample in which reversing any one arc strictly increases the number of directed cycles. The graph adapts a construction of [Carsten Thomassen](https://doi.org/10.1016/j.jctb.2023.01.005).
 
 **Lovász’s path removal problem.** How much connectivity can we preserve when we remove a path? Under each of the conditions below, any two vertices of a finite simple graph can be joined by an induced path with the stated guarantee.
 
@@ -42,7 +42,7 @@ I registered eleven proofs with Palomar, and nine more are published and awaitin
 | [The strong orientation theorem of Nash-Williams](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/nash-williams-strong-orientation) | Every finite multigraph has an orientation that keeps, for every pair of vertices, at least half of the edge connectivity, rounded down (Nash-Williams, 1960) |
 | [Mader's theorem on disjoint S-paths](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/mader-s-paths) | A min-max formula for the number of vertex-disjoint paths joining different classes of terminals (Mader, 1978) |
 | [The Conway–Sloane tetralattices](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/conway-sloane-tetralattices) | Two lattices in dimension 4 with the same number of vectors of each length are isometric only when two of their parameters coincide (Cerviño and Hein, 2011) |
-| [The unitaries of Voiculescu](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/voiculescu-unitaries) | For n ≥ 2, the distance from this pair of n × n matrices to the commuting pairs of unitaries is exactly 2cos(π/2n) (after Voiculescu, 1983) |
+| [The unitaries of Voiculescu](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/voiculescu-unitaries) | For n ≥ 2, the distance from this pair of n × n matrices to the commuting pairs of unitaries is exactly 2cos(π/2n) (Voiculescu, 1983; bound by [Loring](https://doi.org/10.3842/SIGMA.2014.077), 2014; exact value also in a [2026 preprint](https://hexagonmath.org/2612.01180v1)) |
 | [Thomassé's theorem on path partitions](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/thomasse-path-partition) | A strong digraph with stability number α ≥ 2 can be partitioned into α − 1 directed paths (Las Vergnas's conjecture; Thomassé, 2001) |
 | [Danielewski surfaces](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/danielewski-surfaces) | Two complex surfaces can be non-isomorphic even though their products with a line are isomorphic (Danielewski, 1989) |
 
