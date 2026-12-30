@@ -12,7 +12,7 @@ I work on optimization, software, design and open mathematics in Santiago, Chile
 
 ## Proofs in Lean 4
 
-I registered eleven proofs with Palomar, and nine more are published and awaiting registration. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
+I registered eleven proofs with Palomar, and ten more are published and awaiting registration. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
 
 **[Ádám’s conjecture for oriented graphs](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000096&version=1).** Does every finite oriented graph with a directed cycle have an arc whose reversal reduces the cycle count? I formalized a 70-vertex counterexample in which reversing any one arc strictly increases the number of directed cycles. The graph adapts a construction of [Carsten Thomassen](https://doi.org/10.1016/j.jctb.2023.01.005).
 
@@ -36,10 +36,11 @@ I registered eleven proofs with Palomar, and nine more are published and awaitin
 | [Three clouds and the continuum hypothesis](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000218&version=1) | Three clouds cover the plane if and only if the continuum hypothesis holds (Komjáth, 2001; Schmerl, 2003) |
 | [Peak-nesting polynomials](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000183&version=1) | A conjecture of Alexandersson and Leite on ultra log-concavity fails at 130 vertices, and at 139 for connected graphs |
 
-**Published, awaiting Palomar registration.** These nine proofs are also of known results. The source is public and each one passed Palomar's verification workflow on GitHub; registration depends on Palomar's review.
+**Published, awaiting Palomar registration.** The first refutes a conjecture of Gollin and Heuer; the other nine are proofs of known results. The source is public and each one passed Palomar's verification workflow on GitHub; registration depends on Palomar's review.
 
 | Lean project | Result |
 | --- | --- |
+| [A counterexample on the Kőnig property](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/konig-hypergraph-counterexample) | A conjecture of [Gollin and Heuer](https://arxiv.org/abs/1909.08373v3) on the Kőnig property of infinite hypergraphs fails, even when every hyperedge has exactly three vertices. Uses hypergraphs of [Hollom and Randall Shaw](https://arxiv.org/abs/2511.13709) and of [Ahlswede and Khachatrian](https://doi.org/10.1016/0012-365X%2895%2900243-P) |
 | [The Nagata automorphism is wild](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/nagata-wild-automorphism) | Over a field of characteristic zero, it is not a composition of elementary automorphisms (Shestakov and Umirbaev, 2004, following Kuroda's proof) |
 | [Borel circle squaring](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/borel-circle-squaring) | A disc can be cut into finitely many Borel pieces that are translated to form a square of the same area (Marks and Unger, 2017) |
 | [The weighted Lucchesi–Younger theorem](https://github.com/ymontenegro/formal-conjectures-palomar/tree/main/lucchesi-younger-weighted) | In a finite digraph, the minimum weight of a dijoin equals the maximum packing of directed cuts within the weights (after Lucchesi and Younger, 1978) |
@@ -54,10 +55,10 @@ I registered eleven proofs with Palomar, and nine more are published and awaitin
 
 ### Google DeepMind · Formal Conjectures
 
-The project has merged [15 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (15 of 22 submitted, as of December 28, 2026). Across Formal Conjectures and Left to Solve, I have 23 merged contributions of mathematical statements; these are distinct from my registered proofs.
+The project has merged [18 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (18 of 22 submitted, as of December 30, 2026). Across Formal Conjectures and Left to Solve, I have 26 merged contributions of mathematical statements; these are distinct from my registered proofs.
 
 <details>
-<summary>15 merged pull requests</summary>
+<summary>18 merged pull requests</summary>
 
 - [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
 - [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
@@ -74,19 +75,19 @@ The project has merged [15 of my pull requests](https://github.com/google-deepmi
 - [Lovász's path removal conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10656)
 - [The Máčajová–Škoviera conjecture on two perfect matchings](https://github.com/google-deepmind/formal-conjectures/pull/10630)
 - [The weak pentagon problem](https://github.com/google-deepmind/formal-conjectures/pull/11780)
+- [Thomassen's conjecture on girth and average degree](https://github.com/google-deepmind/formal-conjectures/pull/11777)
+- [Seymour's self-minor conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11778)
+- [The Hoàng–McDiarmid conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11779)
 
 </details>
 
 <details>
-<summary>6 open pull requests and 1 closed without merging</summary>
+<summary>3 open pull requests and 1 closed without merging</summary>
 
 **Open**
 
 - [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
 - [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
-- [Thomassen's conjecture on girth and average degree](https://github.com/google-deepmind/formal-conjectures/pull/11777)
-- [Seymour's self-minor conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11778)
-- [The Hoàng–McDiarmid conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11779)
 - [Tarsi's conjecture on unions of degenerate graphs](https://github.com/google-deepmind/formal-conjectures/pull/11781)
 
 **Closed without merging**
@@ -172,4 +173,4 @@ From [Lothal Lab](https://www.lothal.cl/experimentos):
 
 **En español**
 
-Desde Santiago de Chile, trabajo en optimización, software y diseño en [Zerogap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé once demostraciones en Lean 4, la mayoría de teoría de grafos, y las registré en Palomar; otras nueve están publicadas y esperan registro. También contribuyo con enunciados de problemas abiertos: 15 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (28 de diciembre de 2026).
+Desde Santiago de Chile, trabajo en optimización, software y diseño en [Zerogap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé once demostraciones en Lean 4, la mayoría de teoría de grafos, y las registré en Palomar; otras diez están publicadas y esperan registro. También contribuyo con enunciados de problemas abiertos: 18 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (30 de diciembre de 2026).
