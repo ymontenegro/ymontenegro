@@ -1,8 +1,12 @@
 # Yerko Montenegro
 
+Ingeniero civil industrial y magíster de la Universidad de Chile. Trabajo en optimización e inteligencia artificial en [Zerogap](https://zerogap.cl) y soy investigador del Departamento de Ingeniería Industrial de la Universidad de Chile. En mi tiempo libre formalizo problemas matemáticos en Lean 4.
+
+[Currículum](https://ymo.cl/cv) · [Matemáticas](https://ymo.cl/matematicas) · [Google Scholar](https://scholar.google.com/citations?user=pz9EJ4MAAAAJ) · [ORCID](https://orcid.org/0009-0004-2401-878X) · [LinkedIn](https://www.linkedin.com/in/yerko-montenegro-93b16a44/)
+
 I work on optimization, software, design and open mathematics in Santiago, Chile.
 
-- At **[ZeroGap](https://zerogap.cl)**, I build decision tools using operations research and applied AI.
+- At **[Zerogap](https://zerogap.cl)**, I build decision tools using operations research and applied AI.
 - At **[Lothal Studio](https://lothal.cl)**, I work on design, software and interactive experiments in art and science.
 - I use **Lean 4** to formalize proofs, mostly in graph theory, and state open problems for [Google DeepMind’s Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) and [Left to Solve](https://lefttosolve.com).
 
@@ -168,4 +172,4 @@ From [Lothal Lab](https://www.lothal.cl/experimentos):
 
 **En español**
 
-Desde Santiago de Chile, trabajo en optimización, software y diseño en [ZeroGap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé once demostraciones en Lean 4, la mayoría de teoría de grafos, y las registré en Palomar; otras nueve están publicadas y esperan registro. También contribuyo con enunciados de problemas abiertos: 15 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (28 de diciembre de 2026).
+Desde Santiago de Chile, trabajo en optimización, software y diseño en [Zerogap](https://zerogap.cl) y [Lothal Studio](https://lothal.cl). Formalicé once demostraciones en Lean 4, la mayoría de teoría de grafos, y las registré en Palomar; otras nueve están publicadas y esperan registro. También contribuyo con enunciados de problemas abiertos: 15 PR incorporados en Formal Conjectures de Google DeepMind y 8 en Left to Solve (28 de diciembre de 2026).
