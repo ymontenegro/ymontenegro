@@ -1,10 +1,10 @@
 # Yerko Montenegro
 
-Ingeniero civil industrial y magíster de la Universidad de Chile. Trabajo en optimización e inteligencia artificial en [Zerogap](https://zerogap.cl) y soy investigador del Departamento de Ingeniería Industrial de la Universidad de Chile. En mi tiempo libre formalizo problemas matemáticos en Lean 4.
+Ingeniero civil industrial y magíster de la Universidad de Chile. Trabajo en investigación de operaciones, optimización e inteligencia artificial aplicada en [Zerogap](https://zerogap.cl) y soy investigador del Departamento de Ingeniería Industrial de la Universidad de Chile. En mi tiempo libre formalizo problemas matemáticos en Lean 4.
 
 [Currículum](https://ymo.cl/cv) · [Matemáticas](https://ymo.cl/matematicas) · [Google Scholar](https://scholar.google.com/citations?user=pz9EJ4MAAAAJ) · [ORCID](https://orcid.org/0009-0004-2401-878X) · [LinkedIn](https://www.linkedin.com/in/yerko-montenegro-93b16a44/)
 
-I work on optimization, software, design and open mathematics in Santiago, Chile.
+I work on operations research, optimization, applied AI, software, design and open mathematics in Santiago, Chile. I coauthored [The 5G spectrum auction in Chile](https://doi.org/10.1016/j.telpol.2023.102580) in *Telecommunications Policy* (2023).
 
 - At **[Zerogap](https://zerogap.cl)**, I build decision tools using operations research and applied AI.
 - At **[Lothal Studio](https://lothal.cl)**, I work on design, software and interactive experiments in art and science.
@@ -12,7 +12,7 @@ I work on optimization, software, design and open mathematics in Santiago, Chile
 
 ## Proofs in Lean 4
 
-I registered eleven proofs with Palomar, and ten more are published and awaiting registration. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
+I registered eleven proofs with Palomar. Below is a selection of other public formalizations awaiting registration; the full catalogue includes their current status. The [Lean source files](https://github.com/ymontenegro/formal-conjectures-palomar) include the statements and proofs for each result.
 
 **[Ádám’s conjecture for oriented graphs](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000096&version=1).** Does every finite oriented graph with a directed cycle have an arc whose reversal reduces the cycle count? I formalized a 70-vertex counterexample in which reversing any one arc strictly increases the number of directed cycles. The graph adapts a construction of [Carsten Thomassen](https://doi.org/10.1016/j.jctb.2023.01.005).
 
@@ -34,7 +34,7 @@ I registered eleven proofs with Palomar, and ten more are published and awaiting
 | [Stiebitz's theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000096&version=1) | If every vertex v has degree at least a(v) + b(v) + 1, the vertices split into two nonempty parts with at least a(v) and b(v) neighbours inside, respectively (Stiebitz, 1996) |
 | [Two-point sets](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000217&version=1) | Some subset of the plane meets every line in exactly two points, and each line can be given its own cardinal from 2 to the continuum (Mazurkiewicz, 1914; Sierpiński, 1953) |
 | [Three clouds and the continuum hypothesis](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000218&version=1) | Three clouds cover the plane if and only if the continuum hypothesis holds (Komjáth, 2001; Schmerl, 2003) |
-| [Peak-nesting polynomials](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000183&version=1) | A conjecture of Alexandersson and Leite on ultra log-concavity fails at 130 vertices, and at 139 for connected graphs |
+| [Peak-nesting polynomials](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000183&version=1) | A conjecture of Alexandersson and Leite on ultra log-concavity fails at 130 vertices, and at 139 for connected graphs; [external entry in AI Proof Watch](https://aiproofwatch.com/problems/ultra-log-concavity-of-peak-nesting-polynomials) |
 
 **Published, awaiting Palomar registration.** The first refutes a conjecture of Gollin and Heuer; the other nine are proofs of known results. The source is public and each one passed Palomar's verification workflow on GitHub; registration depends on Palomar's review.
 
@@ -55,10 +55,10 @@ I registered eleven proofs with Palomar, and ten more are published and awaiting
 
 ### Google DeepMind · Formal Conjectures
 
-The project has merged [18 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (18 of 22 submitted, as of December 30, 2026). Across Formal Conjectures and Left to Solve, I have 26 merged contributions of mathematical statements; these are distinct from my registered proofs.
+The project has merged [19 of my pull requests](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Aymontenegro+is%3Amerged) on problems in graph theory and combinatorics (19 of 22 submitted, as of December 31, 2026). Across Formal Conjectures and Left to Solve, I have 27 merged contributions of mathematical statements; these are distinct from my registered proofs.
 
 <details>
-<summary>18 merged pull requests</summary>
+<summary>19 merged pull requests</summary>
 
 - [Thomassen's line graph conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10644)
 - [The Borodin–Kostochka conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10645)
@@ -78,17 +78,17 @@ The project has merged [18 of my pull requests](https://github.com/google-deepmi
 - [Thomassen's conjecture on girth and average degree](https://github.com/google-deepmind/formal-conjectures/pull/11777)
 - [Seymour's self-minor conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11778)
 - [The Hoàng–McDiarmid conjecture](https://github.com/google-deepmind/formal-conjectures/pull/11779)
+- [Tarsi's conjecture on unions of degenerate graphs](https://github.com/google-deepmind/formal-conjectures/pull/11781)
 
 </details>
 
 <details>
-<summary>3 open pull requests and 1 closed without merging</summary>
+<summary>2 open pull requests and 1 closed without merging</summary>
 
 **Open**
 
 - [The Bermond–Thomassen and Hoàng–Reed conjectures](https://github.com/google-deepmind/formal-conjectures/pull/10628)
 - [The large sets conjecture](https://github.com/google-deepmind/formal-conjectures/pull/10629)
-- [Tarsi's conjecture on unions of degenerate graphs](https://github.com/google-deepmind/formal-conjectures/pull/11781)
 
 **Closed without merging**
 
